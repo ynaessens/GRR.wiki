@@ -17,3 +17,8 @@ Ci-dessous un aperçu du travail suivi:
 -- une page permettant de supprimer toutes les réservations après une date donnée  
 -- une page permettant de réserver en masse à partir d'un fichier csv  
 -- une page permettant de réserver en masse à partir d'un fichier csv issu du logiciel UnDeuxTemps  
+3. jusqu'au 23/10/2017:
+- reprise de la documentation GRR 1.9.6 et début de mise à jour
+- déplacement des bibliothèques phpCAS vers le dossier /include
+- reprise des patches utilisés dans GEPI pour utilisation derrière un reverse-proxy  
+Ces deux dernières modifications semblent fonctionnelles: merci de tester !
