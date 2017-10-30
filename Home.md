@@ -5,7 +5,7 @@ Les contributions sont bienvenues, notamment pour internationaliser les pages qu
 Ci-dessous un aperçu du travail suivi:
 1. jusqu'au 08/10/2017:
 - correction de bugs
-- modification de liens dans la partie CAS-SSO, mais j'ai une erreur non résolue: Error: Internal script failure
+- modification de liens dans la partie CAS-SSO, mais j'ai une erreur non résolue [résolue au 23/10/2017]: Error: Internal script failure
 2. jusqu'au 15/10/2017:
 - modification de .gitignore : exclusion des fichiers /include/cas.inc.php et /include/config.inc.php 
 - mise à jour du fichier des vacances scolaires (source index-education)
@@ -22,3 +22,8 @@ Ci-dessous un aperçu du travail suivi:
 - déplacement des bibliothèques phpCAS vers le dossier /include
 - reprise des patches utilisés dans GEPI pour utilisation derrière un reverse-proxy  
 Ces deux dernières modifications semblent fonctionnelles: merci de tester !
+4. jusqu'au 30/10/2017:
+- corrections de code diverses
+- ajout d'une fonction d'importation d'utilisateurs depuis l'ENT elycée, devrait fonctionner avec un ENT K d'école de Kosmos, merci pour les retours de tests
+- affichage de la colonne gauche de l'admin dans la page admin_import_users_csv.php
+- poursuite de la mise à jour de la documentation
