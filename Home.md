@@ -27,3 +27,12 @@ Ces deux dernières modifications semblent fonctionnelles: merci de tester !
 - ajout d'une fonction d'importation d'utilisateurs depuis l'ENT elycée, devrait fonctionner avec un ENT K d'école de Kosmos, merci pour les retours de tests
 - affichage de la colonne gauche de l'admin dans la page admin_import_users_csv.php
 - poursuite de la mise à jour de la documentation
+5. jusqu'au 13/11/2017:
+- corrections de code diverses
+
+À venir:
+- modification de la gestion des jours fériés et vacances scolaires
+- modification de la page admin_room.php pour afficher toutes les ressources d'un site donné
+- ajout d'une fonctionnalité d'échange entre deux réservations
+- modification de la page year.php + lien menant à cette page
+- allègement de la fonction d'insertion dans les pages admin_import_csv_direct.php, admin_import_udt.php, admin_import_xml_edt.php pour éviter les pbs de timeout
