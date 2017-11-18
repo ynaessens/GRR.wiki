@@ -29,9 +29,11 @@ Ces deux dernières modifications semblent fonctionnelles: merci de tester !
 - poursuite de la mise à jour de la documentation
 5. jusqu'au 13/11/2017:
 - corrections de code diverses
+6. jusqu'au 18/11/2017 : 
+- modification de la gestion des jours fériés et vacances scolaires
+- corrections de code diverses
 
 À venir:
-- modification de la gestion des jours fériés et vacances scolaires
 - modification de la page admin_room.php pour afficher toutes les ressources d'un site donné
 - ajout d'une fonctionnalité d'échange entre deux réservations
 - modification de la page year.php + lien menant à cette page
