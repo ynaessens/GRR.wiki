@@ -32,9 +32,12 @@ Ces deux dernières modifications semblent fonctionnelles: merci de tester !
 6. jusqu'au 18/11/2017 : 
 - modification de la gestion des jours fériés et vacances scolaires
 - corrections de code diverses
+7. jusqu'au 24/11/2017:
+- correction de code sur la page edit_entry.php
+- ajout d'un lien vers la page year.php depuis le numéro de l'année dans les pages month*.php
 
 À venir:
 - modification de la page admin_room.php pour afficher toutes les ressources d'un site donné
 - ajout d'une fonctionnalité d'échange entre deux réservations
-- modification de la page year.php + lien menant à cette page
+- modification de la page year.php
 - allègement de la fonction d'insertion dans les pages admin_import_csv_direct.php, admin_import_udt.php, admin_import_xml_edt.php pour éviter les pbs de timeout
