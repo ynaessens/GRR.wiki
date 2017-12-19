@@ -1,5 +1,5 @@
-Pour une version stable de GRR, veuillez vous reporter au dépôt officiel : JeromeDevome
-En créant cette branche de GRR, et en attendant que Jérôme Devome prenne en compte les modifications apportées, je mets à la disposition de la communauté une version de GRR avec l'ambition de maintenir une version stabilisée et enrichie.
+Pour une version stable de GRR, veuillez vous reporter au dépôt officiel : [Jérôme Devome](https://github.com/JeromeDevome/GRR/tree/GRR-3.3.1).
+Ici, je mets à la disposition de la communauté une version de développement de GRR avec l'ambition de maintenir une version stabilisée et enrichie. Le code peut évoluer régulièrement.
 
 Les contributions sont bienvenues, notamment pour internationaliser les pages qui ne le sont pas.
 
@@ -36,9 +36,13 @@ Ces deux dernières modifications semblent fonctionnelles: merci de tester !
 7. jusqu'au 24/11/2017:
 - correction de code sur la page edit_entry.php
 - ajout d'un lien vers la page year.php depuis le numéro de l'année dans les pages month*.php
+8. jusqu'au 18/12/2017:
+- finalisation du paramétrage de la connexion CAS-SSO en page admin_config_sso.php
+- colorisation des jours fériés et de vacances dans la page year.php
+- modification de la page admin_room.php pour afficher toutes les ressources d'un site donné
+- correction de bugs signalés par scoubinaire sur le forum
 
 À venir:
-- modification de la page admin_room.php pour afficher toutes les ressources d'un site donné
 - ajout d'une fonctionnalité d'échange entre deux réservations
 - modification de la page year.php
 - allègement de la fonction d'insertion dans les pages admin_import_csv_direct.php, admin_import_udt.php, admin_import_xml_edt.php pour éviter les pbs de timeout
