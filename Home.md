@@ -1,5 +1,5 @@
 Pour une version stable de GRR, veuillez vous reporter au dépôt officiel : [Jérôme Devome](https://github.com/JeromeDevome/GRR/tree/GRR-3.3.1).
-Ici, je mets à la disposition de la communauté une version de développement de GRR avec l'ambition de maintenir une version stabilisée et enrichie. Le code peut évoluer régulièrement.
+Ici, je mets à la disposition de la communauté une version de développement de GRR avec l'ambition de maintenir une version stabilisée et enrichie. Le code peut évoluer régulièrement. La stabilité n'est pas garantie.
 
 Les contributions sont bienvenues, notamment pour internationaliser les pages qui ne le sont pas.
 
